@@ -1,0 +1,16 @@
+server:
+  port: 8888
+spring:
+  application:
+    name: spring-cloud-config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/brunomlima2323/bml-config-server
+          search-paths: 'greeting-service*'
+#          username: username
+#          password: password
+#  profiles:
+#    active:
+#      - native
